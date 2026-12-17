@@ -48,6 +48,4 @@ Supply your own Leaguepedia ScoreboardGames JSON array. Each row needs GameId, D
 
 The benchmark expects enough history for both outcomes in every window. Cached data and model binaries are excluded. With the original project cache, use the 6,000-row JSON as history.json. Tested with numpy 2.3.5, pandas 2.2.3 and scikit-learn 1.8.0.
 
-## Contributions
-
-Alex Kim designed the original pipeline and project structure, then refined the implementation with Claude Code. OpenAI Codex implemented the rolling evaluation, Elo and familiarity features, offline forecast interface, tests and documentation.
+*Developed with the help of AI coding tools.*
